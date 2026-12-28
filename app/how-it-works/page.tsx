@@ -38,7 +38,7 @@ const sections: PolicySection[] = [
     content: (
       <>
         <p>The audit uses the same six documented checks for every eligible public repository.</p>
-        <PolicyTable>
+        <PolicyTable caption="Maximum points for each repository check">
           <thead className="border-b border-muted/25 font-mono text-xs uppercase tracking-[0.12em] text-muted">
             <tr>
               <th className="px-4 py-3 font-semibold">Signal</th>
@@ -72,7 +72,7 @@ const sections: PolicySection[] = [
         <p>
           A direct audit and an embedded badge do not show the same freshness. A direct audit is the current check; a badge is a shareable copy that may lag behind it for a short time.
         </p>
-        <PolicyTable>
+        <PolicyTable caption="GitHub data freshness for audits, reports and badges">
           <thead className="border-b border-muted/25 font-mono text-xs uppercase tracking-[0.12em] text-muted">
             <tr>
               <th className="px-4 py-3 font-semibold">Surface</th>

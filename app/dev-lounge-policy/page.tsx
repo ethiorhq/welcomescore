@@ -27,7 +27,7 @@ const sections: PolicySection[] = [
     title: "Participate safely",
     content: (
       <>
-      <PolicyTable>
+      <PolicyTable caption="Allowed and prohibited uses of the Dev Lounge">
         <thead className="border-b border-muted/25 font-mono text-xs uppercase tracking-[0.12em] text-muted"><tr><th className="px-4 py-3 font-semibold">Use the Lounge for</th><th className="px-4 py-3 font-semibold">Do not use the Lounge for</th></tr></thead>
         <tbody className="divide-y divide-muted/15 text-muted">
           <tr><td className="px-4 py-3">Practical questions about first contributions, project documentation, newcomer-friendly workflows, and constructive open-source progress.</td><td className="px-4 py-3">Credentials, private keys, access tokens, passwords, personal data, payment details, private repository material, or security-vulnerability details.</td></tr>
