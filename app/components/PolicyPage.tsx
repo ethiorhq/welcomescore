@@ -99,10 +99,15 @@ export function PolicyCallout({ children }: { children: ReactNode }) {
   );
 }
 
-export function PolicyTable({ children }: { children: ReactNode }) {
+export function PolicyTable({ caption, children }: { caption?: string; children: ReactNode }) {
   return (
     <div className="overflow-x-auto rounded-md border border-muted/25 bg-surface/70">
       <table className="min-w-full border-collapse text-left text-sm">
+        {caption && (
+          <caption className="border-b border-muted/25 px-4 py-3 text-left text-sm font-medium text-text">
+            {caption}
+          </caption>
+        )}
         {children}
       </table>
     </div>
